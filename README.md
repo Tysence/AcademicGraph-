@@ -151,13 +151,6 @@ AcademicGraph is architected from the ground up to keep your academic records st
 
 ## Download & Installation
 
-Pre-compiled APKs for the latest build are available directly inside the [`apks/`](apks/) directory:
-
-| File | Build Type | Size | SHA-256 |
-| :--- | :--- | :--- | :--- |
-| [`AcademicGraph-release.apk`](apks/AcademicGraph-release.apk) | Release | 17 MB | `1d99af33d7738c8191d313079c702e55808c1c9eebe36af5d2bea8cc3bf4ce2f` |
-| [`AcademicGraph-debug.apk`](apks/AcademicGraph-debug.apk) | Debug | 27 MB | `2023c524d3d604650925fa4cc33f30516e62a3445893ca7049cf6625cda0f54f` |
-
 ### Building from Source
 
 1. Clone the repository:
