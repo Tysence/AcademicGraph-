@@ -173,7 +173,7 @@ AcademicGraph is architected from the ground up to keep your academic records st
 Since AcademicGraph is distributed outside the Google Play Store, Android may display standard sideloading prompts during installation.
 
 1. **Download the APK**
-   - Download `AcademicGraph-release.apk` (recommended for everyday use) from the [`apks/`](apks/) folder or the repository's **Releases** page.
+   - Download `AcademicGraph-release.apk` (recommended for everyday use) from the repository's **Releases** page.
    - Open the downloaded `.apk` file on your Android device (Android 7.0 / API 24 or higher).
 2. **Allow Installation**
    - If prompted, allow your browser or file manager to install unknown apps.
