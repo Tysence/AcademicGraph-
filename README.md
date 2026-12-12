@@ -64,7 +64,7 @@ Most study trackers lock your academic progress behind cloud accounts, rigid tem
 
 <div align="center">
 
-![AcademicGraph Diagnostic Analytics — Score Trends & Syllabus Balance across Flat Material 3 and Liquid Material 3](assets/readme/showcase-analytics.png)
+![AcademicGraph Diagnostic Analytics — Score Trends & Syllabus Balance across Flat Material 3 and Liquid Material 3](assets/readme/1797116921258~2.jpg)
 
 *Diagnostic analytics rendered identically across **Flat Material 3** (left) and **Liquid Material 3** (right), pairing score trajectories with goal benchmarks and subject-level syllabus matrices. All statistics, dates, and entries shown are demonstration data.*
 
