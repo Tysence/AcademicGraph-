@@ -97,7 +97,7 @@ Most study trackers lock your academic progress behind cloud accounts, rigid tem
 
 <div align="center">
 
-![AcademicGraph Appearance Studio — Four Interface Styles, One Complete Workspace](assets/readme/showcase-styles.png)
+![AcademicGraph Appearance Studio — Four Interface Styles, One Complete Workspace](assets/readme/1797116932245~2.jpg)
 
 *Every feature, workflow, and chart works identically across all four built-in design languages. Left to right: **Appearance Studio** style and theme picker, **Liquid Material 3**, and **Neobrutalism**.*
 
