@@ -1,6 +1,6 @@
 <div align="center">
 
-![AcademicGraph — Your academics. Your data. Your system.](assets/readme/hero-banner.png)
+![AcademicGraph — Your academics. Your data. Your system.](assets/readme/1797116914609~2.jpg)
 
 # AcademicGraph
 
