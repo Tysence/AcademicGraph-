@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/img_app_icon_paper_graph_1797111323854.jpg" alt="AcademicGraph App Icon" width="120" />
+![AcademicGraph — Your academics. Your data. Your system.](assets/readme/hero-banner.png)
 
 # AcademicGraph
 
@@ -8,14 +8,15 @@
 
 An offline-first Android application for syllabus tracking, exam performance analytics, custom study metrics, and a customizable workspace powered by four distinct visual design systems.
 
-![Platform](https://img.shields.io/badge/Platform-Android-2557A7?style=flat-square&logo=android&logoColor=FFFFFF)
-![Language](https://img.shields.io/badge/Language-Kotlin-2557A7?style=flat-square&logo=kotlin&logoColor=FFFFFF)
-![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-141413?style=flat-square&logo=jetpackcompose&logoColor=60A5FA)
-![Storage](https://img.shields.io/badge/Storage-Room%20SQLite-141413?style=flat-square)
-![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-1B7A56?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Android-2ED573?style=flat-square&logo=android&logoColor=000000)
+![Language](https://img.shields.io/badge/Language-Kotlin-2ED573?style=flat-square&logo=kotlin&logoColor=000000)
+![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-181A18?style=flat-square&logo=jetpackcompose&logoColor=2ED573)
+![Storage](https://img.shields.io/badge/Storage-Room%20SQLite-181A18?style=flat-square)
+![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-181A18?style=flat-square)
 
 [About](#about-academicgraph) •
 [Key Features](#key-features) •
+[Showcase](#application-showcase) •
 [Interface Styles](#four-interface-styles) •
 [How It Works](#how-academicgraph-works) •
 [Tech Stack](#technology-stack) •
@@ -24,7 +25,9 @@ An offline-first Android application for syllabus tracking, exam performance ana
 
 </div>
 
----
+<p align="center">
+  <img src="assets/readme/divider.png" alt="" width="100%" />
+</p>
 
 ## About AcademicGraph
 
@@ -37,8 +40,8 @@ Most study trackers lock your academic progress behind cloud accounts, rigid tem
 ## Key Features
 
 ### Modular Home Dashboard
-- **Multi-Tab Workspace:** Switch between **Overview** and **Deep Dive** dashboard views tailored to both quick daily checks and detailed progress reviews.
-- **Customizable Widgets:** Reorder, enable, or hide dashboard cards—including Overall Syllabus Progress, Subject Breakdown, Test Performance Trend, Custom Metrics, and Attention Needed alerts.
+- **Multi-Tab Workspace:** Switch between **Overview**, **Exams**, **Study**, **Performance**, and **Deep Dive** views tailored to both quick daily checks and detailed progress reviews.
+- **Customizable Widgets:** Reorder, enable, or hide dashboard cards—including Overall Academic Progress, Syllabus Completion, Subject Breakdown, Exam Benchmark, Recent Performance, Test Performance Trend, Custom Metrics, and Attention Needed alerts.
 - **Instant Workspace Switching:** Open the **Quick Style Switcher** directly from the top bar to change the entire visual style in one tap.
 
 ### Subjects & Chapter Syllabus Tracking
@@ -47,32 +50,67 @@ Most study trackers lock your academic progress behind cloud accounts, rigid tem
 - **Weak-Spot Visibility:** Automatically surfaces subjects and chapters that need attention so revision time stays focused.
 
 ### Tests & Exam Performance
-- **Structured Exam Log:** Record unit tests, quizzes, mock exams, and finals with obtained/total scores, automatic percentage calculations, dates, and mistake reflections.
-- **Subject-Scoped Filtering:** Filter test history by subject to isolate progress or spot recurring weaknesses over time.
+- **Structured Assessment Ledger:** Record unit tests, quizzes, mock exams, and finals with obtained/total scores, automatic percentage calculations, dates, difficulty tags (`Easy`, `Medium`, `Hard`), and top-level **Avg**, **Best**, **Low**, and **Logged** summaries.
+- **Mistakes to Revise:** Attach dedicated mistake reflections directly to any recorded test so weak areas stay visible right beside your score history.
+- **Targeted Filtering:** Filter test history by subject and difficulty level to isolate progress or spot recurring weaknesses over time.
 
 ### Custom Metrics & Study Trackers
-- **Flexible Personal Trackers:** Define your own numeric goals—such as study hours, practice problems solved, coding sessions, or reading targets—with custom units and targets.
-- **One-Tap Controls & Pinning:** Increment or decrement values directly from the Metrics screen or pin favorite trackers right onto your Home Dashboard.
+- **Flexible Personal Trackers:** Define your own numeric, counter, or progress indicators—such as study hours, questions solved, coding problems, or reading targets—with custom units and targets.
+- **One-Tap Controls & Pinning:** Increment or decrement values directly from the Metrics screen using `-` / `+` controls, or pin favorite trackers right onto your Home Dashboard.
 
 ### Diagnostic Analytics & Global Search
-- **Visual Trend Suites:** Inspect score trajectories on custom Compose Canvas line charts, circular syllabus progress rings, and horizontal mastery bars—filterable by subject.
+- **Visual Trend Suites:** Inspect **Score Trend Over Time** curves against target goal lines, circular syllabus progress rings, **Syllabus vs Exam Performance** matrices, and **Chapter Confidence Distribution**—all drawn on custom Compose `Canvas` components and filterable by subject.
 - **Instant Cross-Workspace Search:** Search across subjects, chapters, tests, and custom metrics from a unified Search screen with immediate navigation.
+
+<div align="center">
+
+![AcademicGraph Diagnostic Analytics — Score Trends & Syllabus Balance across Flat Material 3 and Liquid Material 3](assets/readme/showcase-analytics.png)
+
+*Diagnostic analytics rendered identically across **Flat Material 3** (left) and **Liquid Material 3** (right), pairing score trajectories with goal benchmarks and subject-level syllabus matrices. All statistics, dates, and entries shown are demonstration data.*
+
+</div>
 
 ### Appearance Studio & Personalization
 - **Four Distinct Interface Styles:** Switch seamlessly between **Neumorphism**, **Neobrutalism**, **Flat Material 3**, and **Liquid Material 3** with every screen, card, chart, and navigation bar adapting cleanly.
 - **Six Curated Color Themes:** Choose from **System**, **Paper Light**, **Warm Sepia**, **Obsidian**, **Midnight**, and true **AMOLED** pitch black.
 - **Custom Accent Engine:** Pick from 7 calibrated accent presets (**Forest**, **Terracotta**, **Cobalt Ink**, **Ochre**, **Oxford Plum**, **Studio Teal**, **Monochrome**) or dial in any **Custom HSV / HEX** accent color.
 
----
+<p align="center">
+  <img src="assets/readme/divider.png" alt="" width="100%" />
+</p>
+
+## Application Showcase
+
+<div align="center">
+
+![AcademicGraph Core Application Showcase — Home Dashboard, Tests & Exams, and Custom Metrics](assets/readme/showcase-core.png)
+
+*Left to right: **Home Dashboard** (`Liquid Material 3`), **Tests & Exams** assessment ledger (`Liquid Material 3`), and **Custom Metrics** personal trackers (`Flat Material 3`). All subjects, scores, dates, and tracker entries shown are demonstration data.*
+
+</div>
+
+<p align="center">
+  <img src="assets/readme/divider.png" alt="" width="100%" />
+</p>
 
 ## Four Interface Styles
 
-Every feature, workflow, and chart works identically across all four built-in design languages—giving different users the exact visual feel they prefer:
+<div align="center">
 
-- **Neumorphism:** Extruded soft matte surfaces sharing canvas-parity tones, dual-direction diffused light and shade shadows, subtle bevel highlights, and carved inset progress troughs.
-- **Neobrutalism:** High-contrast raw editorial geometry with crisp `2.dp` ink borders, zero-blur hard offset shadows, angular polyline charts, bold `Space Grotesk` display headers, and framed progress bars.
-- **Flat Material 3:** Clean, structured Material 3 tonal hierarchy with hairline dividers, balanced spacing, `Plus Jakarta Sans` typography, and high-clarity `JetBrains Mono` numeric data figures.
-- **Liquid Material 3:** Translucent glass layers floating over a subtle ambient tonal wash, diagonal specular rim highlights, glossy capsule progress bars, and frosted navigation chrome.
+![AcademicGraph Appearance Studio — Four Interface Styles, One Complete Workspace](assets/readme/showcase-styles.png)
+
+*Every feature, workflow, and chart works identically across all four built-in design languages. Left to right: **Appearance Studio** style and theme picker, **Liquid Material 3**, and **Neobrutalism**.*
+
+</div>
+
+<br />
+
+| Style | Visual Character | Design System Details |
+| :--- | :--- | :--- |
+| **Neumorphism** | Soft Tactile UI | Extruded soft matte surfaces sharing canvas-parity tones, dual-direction diffused light and shade shadows, subtle bevel highlights, and carved inset progress troughs. |
+| **Neobrutalism** | Bold Raw Print | High-contrast raw editorial geometry with crisp `2.dp` ink borders, zero-blur hard offset shadows, angular polyline charts, bold `Space Grotesk` display headers, and framed progress bars. |
+| **Flat Material 3** | Clean Tonal M3 | Structured Material 3 tonal hierarchy with hairline dividers, balanced spacing, `Plus Jakarta Sans` typography, and high-clarity `JetBrains Mono` numeric data figures. |
+| **Liquid Material 3** | Fluid Glass M3 | Translucent glass layers floating over a subtle ambient tonal wash, diagonal specular rim highlights, glossy capsule progress bars, and frosted navigation chrome. |
 
 ---
 
@@ -107,7 +145,9 @@ AcademicGraph is architected from the ground up to keep your academic records st
 - **No Sensitive Permissions Required:** Runs cleanly without requesting storage, camera, location, contacts, or accessibility permissions.
 - **Portable JSON Snapshots:** Export your entire academic workspace to JSON or import a snapshot directly from **Settings**, load a sample academic workspace for testing, or wipe all local data in one confirmation step.
 
----
+<p align="center">
+  <img src="assets/readme/divider.png" alt="" width="100%" />
+</p>
 
 ## Download & Installation
 
@@ -122,8 +162,8 @@ Pre-compiled APKs for the latest build are available directly inside the [`apks/
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd <repository-folder>
+   git clone [https://github.com/Tysence/AcademicGraph-.git](https://github.com/Tysence/AcademicGraph-.git)
+   cd AcademicGraph-
    ```
 2. Build a debug or release APK using Gradle (requires Android SDK, Java 11+):
    ```bash
@@ -140,7 +180,7 @@ Pre-compiled APKs for the latest build are available directly inside the [`apks/
 Since AcademicGraph is distributed outside the Google Play Store, Android may display standard sideloading prompts during installation.
 
 1. **Download the APK**
-   - Download `AcademicGraph-release.apk` (recommended for everyday use) from the `apks/` folder or the repository's **Releases** page.
+   - Download `AcademicGraph-release.apk` (recommended for everyday use) from the [`apks/`](apks/) folder or the repository's **Releases** page.
    - Open the downloaded `.apk` file on your Android device (Android 7.0 / API 24 or higher).
 2. **Allow Installation**
    - If prompted, allow your browser or file manager to install unknown apps.
@@ -152,8 +192,14 @@ Since AcademicGraph is distributed outside the Google Play Store, Android may di
 
 ---
 
+## License
+
+Refer to the repository's `LICENSE` file for licensing and usage terms.
+
+---
+
 <div align="center">
 
-Made with ☕ by [@Tysence](https://github.com/Tysence)
+Maintained by [@Tysence](https://github.com/Tysence)
 
 </div>
